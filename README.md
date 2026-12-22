@@ -23,8 +23,5 @@ This is a simple, responsive website showcasing the professional profile of Adam
 
 ## How to Access 🔗
 
-- GitHub Pages:  
+- Page:
   https://adam-machowina.github.io/ICC-coaching/
-
-- Official Domain:  
-  https://machowina.pl/
